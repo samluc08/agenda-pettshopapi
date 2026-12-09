@@ -1,0 +1,10 @@
+{
+  "name": "petshop-agenda",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Agenda de banho, tosa e consultas de um pet shop: API Node.js, Neon (PostgreSQL) e deploy na Vercel",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  }
+}
